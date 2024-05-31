@@ -5,7 +5,7 @@ Here are some tutorials for using The Pushdown Collection
 The purpose of this project is to allow anyone to learn automata theory, including those who may struggle with other software for accessibility reasons. Please consult the following for ease of use
 
  - [Turn off animations](https://github.com/J0EKW/the-pushdown-collection/wiki/TurnOffAnimations)
- - [Slow down animations](https://github.com/J0EKW/the-pushdown-collection/wiki/SlowDownAnimations)
+ - [Change animation speed](https://github.com/J0EKW/the-pushdown-collection/wiki/AnimationSpeed)
  - [Change colour theme](https://github.com/J0EKW/the-pushdown-collection/wiki/ChangeColourTheme)
  - [Change text size](https://github.com/J0EKW/the-pushdown-collection/wiki/ChangeTextSize)
 
