@@ -2,7 +2,7 @@ States are the basic building blocks of state machines. In order to simulate a s
 
 # Using the GUI buttons
 
-1. At the top of the screen, you will see 4 buttons, resembling the image below. These control what functionality your mouse has. There's always one with a dark background, indicating that it is the selected one. Initially, **click & drag** is selected, as the first button is dark. This can be confirmed by hovering the mouse over it, to reveal that it says "click & drag** 
+1. At the top of the screen, you will see 4 buttons, resembling the image below. These control what functionality your mouse has. There's always one with a dark background, indicating that it is the selected one. Initially, **click & drag** is selected, as the first button is dark. This can be confirmed by hovering the mouse over it, to reveal that it says "click & drag"
 
 ![image](https://github.com/J0EKW/the-pushdown-collection/assets/73997025/fb8caab2-368e-4c99-9c01-3803896cc15a)
 
