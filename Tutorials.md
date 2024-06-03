@@ -17,8 +17,6 @@ These assume you want to use the default configuration of the Pushdown Automaton
  - [Add State](https://github.com/J0EKW/the-pushdown-collection/wiki/AddState)
  - [Edit State](https://github.com/J0EKW/the-pushdown-collection/wiki/EditState)
  - [Delete State](https://github.com/J0EKW/the-pushdown-collection/wiki/DeleteState)
- - [Set Initial State](https://github.com/J0EKW/the-pushdown-collection/wiki/SetInitialState)
- - [Set Final State](https://github.com/J0EKW/the-pushdown-collection/wiki/SetFinalState)
 
 ## Transitions
  - [Add Transition](https://github.com/J0EKW/the-pushdown-collection/wiki/AddTransition)
