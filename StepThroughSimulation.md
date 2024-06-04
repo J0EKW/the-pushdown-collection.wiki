@@ -1,0 +1,7 @@
+Stepping through the simulation will show you how the state changes from transition to transition, and will not move until the user gives the go-ahead. This gives the user time to see what the automaton is doing, and is particularly useful for non-deterministic automata. If you want a quicker more high level method of evaluating an automaton, please follow [this tutorial](https://github.com/J0EKW/the-pushdown-collection/wiki/StepThroughSimulation)
+
+1. To step through the simulation, make sure your simulation is valid. It must have an initial state and, if you want it to be possible to reach an accepting configuration, you need atleast one accepting state. Follow [this tutorial](https://github.com/J0EKW/the-pushdown-collection/wiki/LoadAnInput) to make an input for your simulation.
+
+2. Click the button with one facing to the right. You should see a number of animations happen in the GUI, with boxes in the footer. These represent the immediate transitions that the automaton can do from the current state or states.
+
+3. Repeat step two to see the simulation progress. When the footer is empty, the simulation has reached its end. Follow [this tutorial](https://github.com/J0EKW/the-pushdown-collection/wiki/InterpretingSimulationState) to interpret the state from step to step.
