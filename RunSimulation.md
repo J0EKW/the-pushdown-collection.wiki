@@ -4,4 +4,4 @@ Running the simulation will evaluate an automaton against an input until all pos
 
 2. Click the button with two arrows facing to the right. You should see a number of animations happen in sequence, with boxes appearing and disappearing in the box at the bottom of the screen. 
 
-3. Once all the boxes are gone and the animations stop, the run is complete. 
+3. Once all the boxes are gone and the animations stop, the run is complete. Follow [this tutorial](https://github.com/J0EKW/the-pushdown-collection/wiki/InterpretingSimulationState) to interpret results.
