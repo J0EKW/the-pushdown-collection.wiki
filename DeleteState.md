@@ -12,7 +12,7 @@ You may want to remove states due to not needing them anymore or simply adding t
 
 3. Click the state(s) you wish to remove with the _left mouse button_. This will remove the state and all connected transitions. As of 0.1.0, there is no way to undo this action, so be cautious. You can remove states multiple times, as the remove functionality will not stop unless you do step 4.
 
-4. To stop removing entities by clicking the mouse, go back to the 4 buttons at the top and click the one on the left, the **click & drag** one. Once done, you will no longer be able to add states by clicking the left mouse button (Follow these steps again to be able to add states again in this manner).
+4. To stop removing entities by clicking the mouse, go back to the 4 buttons at the top and click the one on the left, the **click & drag** one. Once done, you will no longer be able to remove entities by clicking the left mouse button (Follow these steps again to be able to remove entities again in this manner).
 
 # Using the text sidebar
 
