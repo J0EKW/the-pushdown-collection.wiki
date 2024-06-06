@@ -34,6 +34,14 @@ This version will allow users to upload and download automata. The file format t
 - Add functionality to upload automaton
 - Update Wiki as necessary
 
+## V 0.1.4 (30/09/24)
+
+This version will provide proper support for the application on tablets and phones
+
+- Have application recognise device its on
+- Have different layout for smaller screens
+- Update Wiki as necessary
+
 # V 0.2 (Unknown date)
 
 **Daily challenge update**, add daily challenges to make automata that accept a specific langauge
