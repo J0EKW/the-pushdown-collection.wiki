@@ -40,5 +40,3 @@ These assume you already know how to use states, transitions and run simulations
  - [Making Alternating Pushdown Automata](https://github.com/J0EKW/the-pushdown-collection/wiki/AlternatingAutomata)
  - [Making Visibly Pushdown Automata](https://github.com/J0EKW/the-pushdown-collection/wiki/VisiblyPushdownAutomata)
  - [Changing Stack Count](https://github.com/J0EKW/the-pushdown-collection/wiki/StackCount)
- - [Making Finite State Machines](https://github.com/J0EKW/the-pushdown-collection/wiki/FiniteStateMachines)
- - [Making Turing Machines](https://github.com/J0EKW/the-pushdown-collection/wiki/TuringMachines)
