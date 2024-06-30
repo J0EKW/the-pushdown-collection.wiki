@@ -6,11 +6,12 @@ By default, the input you provide for simulations is exactly what you type in. H
 
 2. Click on the box containing the text "input" to open the **input section**. Your options tab should look like this;
 
-![image](https://github.com/J0EKW/the-pushdown-collection/assets/73997025/da70073c-88c0-4696-b677-f69da551c3d8)
+![image](https://github.com/J0EKW/the-pushdown-collection/assets/73997025/44d333e5-1b85-4b5b-8919-41b63dcce922)
 
-3. To have characters at the start and end of the input, click the checkbox to the right of "bookend input". Your options tab should look like this, with the characters next to "Front char" and "End char" should be visible in the simulation box;
+3. To have characters at the start and end of the input, click the checkbox to the right of "bookend input". Your options tab should look like this.
 
-![image](https://github.com/J0EKW/the-pushdown-collection/assets/73997025/b764b5d2-5ff2-4051-9d5b-0248f694893d)
-![image](https://github.com/J0EKW/the-pushdown-collection/assets/73997025/240c0d25-7869-49c1-848d-1d5f899f6ff9)
+![image](https://github.com/J0EKW/the-pushdown-collection/assets/73997025/e325e467-4f5b-4744-b656-1fc7f557267d)
 
-You can change the front and end characters by changing their values in their respective text boxes. **Make sure to press enter** to secure any changes.
+4. In the alphabet section, two new subsets are available; **start** and **end**. As can be seen in the simulation section beneath it, these indicate the characters that will bookend the input. By default, they're set to [ and ], however these can be edited like any other character. **Make sure to press enter** to secure any changes.
+
+![image](https://github.com/J0EKW/the-pushdown-collection/assets/73997025/a4db3674-4fc2-4e9b-a626-6a531900a169)
