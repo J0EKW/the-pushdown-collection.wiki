@@ -8,7 +8,7 @@ Any bugs/poor programming that are reported or found will be folded into their n
 
 - This is the base version of the application
 
-## V 0.1.1 (30/06/24)
+## V 0.1.1 (released)
 
 This version will implement a better alphabet implementation. All automata have a strict alphabet, its just very implicit in the current application making it easier to make transitions you don't want.
 
